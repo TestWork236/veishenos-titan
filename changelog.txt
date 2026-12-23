@@ -6,6 +6,13 @@ v1.8:
 5. Added a lot of options in the right click context menus of folders and files.
 6. Added a modal for "Please set your Gemini API Key first. Click the key icon." error.
 7. Pressing spacebar on a selected file now opens quick look.
+8. Fixed desktop file context menus overflowing past the bottom viewport edge, keeping all actions visible and clickable with the same viewport clamping used by the desktop context menu.
+9. Removed the big gap between the first app icon and the menu bar in macOS UI mode.
+10. Added ability to add different wallpapers for both the desktop and lock screen, select which background to change by going into Settings > Background, and selecting "Desktop" or "Lock Screen."
+11. Fixed when saving a file to a folder which had a tag, in the save as dialog box, that folder was not showing in that tag colour.
+12. Added a confirmation to close an unsaved tab in the Notes app.
+13. Added a small cross button on the notifications in the notification center to clear a specific notification.
+14. Fixed, now clicking "Save" in an already existing doesn't invoke the "Save As" dialog box, it only opens on clicking the "Save As" option. The "Save" button now updates the file's contents directly.
 
 v1.7:
 1. Added support for multiple audio tracks and subtitle tracks switching using MP4Box.
